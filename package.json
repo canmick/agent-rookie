@@ -1,0 +1,19 @@
+{
+  "name": "agent-rookie",
+  "version": "1.0.0",
+  "private": true,
+  "description": "前端智能体开发学习仓库",
+  "scripts": {
+    "dev": "pnpm -r --filter=lesson1-10 dev",
+    "dev:lesson1-10": "pnpm --filter lesson1-10 dev",
+    "dev:lesson11-20": "pnpm --filter lesson11-20 dev",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "clean": "pnpm -r run clean"
+  },
+  "keywords": ["ai", "agent", "frontend"],
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
