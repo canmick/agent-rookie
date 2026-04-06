@@ -33,9 +33,12 @@ const navLinks = computed(() =>
 <style>
 #app {
   font-family: Avenir, Helvetica, Arial, sans-serif;
+  display: flex;
 }
 
 nav {
+  display: flex;
+  flex-direction: column;
   padding: 20px;
   background: #f5f5f5;
 }

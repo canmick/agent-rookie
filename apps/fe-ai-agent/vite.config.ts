@@ -8,11 +8,11 @@ export default defineConfig({
     allowedHosts: true,
     port: 4399,
     proxy: {
-      // '/api': {
-      //   target: 'http://localhost:3000',
-      //   secure: false,
-      //   rewrite: path => path.replace(/^\/api/, ''),
-      // },
+      '/api': {
+        target: 'http://localhost:3000',
+        secure: false,
+        rewrite: path => path.replace(/^\/api/, ''),
+      },
     },
   },
 })
